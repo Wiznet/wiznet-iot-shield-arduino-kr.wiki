@@ -29,8 +29,8 @@
 
 ### Arduino 기반으로 Cat.M1 응용 개발 시작하기
 
-[![Watch the video](https://github.com/Wiznet/wiznet-iot-shield-mbed-kr/blob/master/docs/imgs/youtube_arduino_gettingstarted.png)](https://youtu.be/BCkNTRGBWxE)
+[![Watch the video](https://github.com/Wiznet/wiznet-iot-shield-arduino-kr/blob/master/docs/imgs/youtube_arduino_gettingstarted.png)](https://youtu.be/BCkNTRGBWxE)
 
 ### LTE Cat.M1: TCP client 예제코드 소개와 활용
 
-[![Watch the video](https://github.com/Wiznet/wiznet-iot-shield-mbed-kr/blob/master/docs/imgs/youtube_samplecode_tcpclient.png)](https://youtu.be/qyOocQNyKRg)
+[![Watch the video](https://github.com/Wiznet/wiznet-iot-shield-arduino-kr/blob/master/docs/imgs/youtube_samplecode_tcpclient.png)](https://youtu.be/qyOocQNyKRg)
